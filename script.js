@@ -2,7 +2,7 @@ const weatherForm = document.querySelector(".weatherForm");
 const cityInput = document.querySelector(".cityInput");
 const card = document.querySelector(".card");
 
-const apiKey = "YOUR_API_KEY"; // <-- shu yerga kalitingizni yozing
+const apiKey = "YOUR_API_KEY"; 
 
 weatherForm.addEventListener("submit", async event => {
 
@@ -27,7 +27,7 @@ weatherForm.addEventListener("submit", async event => {
 
 async function getWeatherData(city){
 
-    const apiUrl = 'https://weather.visualcrossing.com/VisualCrossingWebServices/rest/services/timeline/[location]/[date1]/[date2]?key=78c187f99a2b3a3a7a6b23a0bac6bc90';
+    const apiUrl = 'https://api.openweathermap.org/data/3.0/onecall?lat=33.44&lon=-94.04&exclude=hourly,daily&appid=78c187f99a2b3a3a7a6b23a0bac6bc90';
 
     const response = await fetch(apiUrl);
 
